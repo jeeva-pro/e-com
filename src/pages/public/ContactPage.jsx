@@ -1,0 +1,3 @@
+export default function ContactPage() {
+  return <section className="container-page py-12"><div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr]"><div className="card p-6"><h1 className="text-3xl font-black">Contact Us</h1><p className="mt-3 text-slate-600 dark:text-slate-300">Questions, partnerships, vendor onboarding, or customer support.</p></div><form className="card grid gap-4 p-6"><input className="soft-input" placeholder="Name" /><input className="soft-input" placeholder="Email" /><select className="soft-input"><option>Customer Support</option><option>Vendor Support</option><option>Enterprise Sales</option></select><textarea className="soft-input min-h-36" placeholder="Message" /><button className="btn-primary">Send Message</button></form></div></section>;
+}

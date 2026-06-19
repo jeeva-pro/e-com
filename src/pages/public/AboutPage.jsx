@@ -1,0 +1,3 @@
+export default function AboutPage() {
+  return <section className="container-page py-12"><div className="card p-8"><h1 className="text-3xl font-black">About NovaMart</h1><p className="mt-4 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">NovaMart is a frontend-only premium marketplace concept designed for enterprise ecommerce experiences, vendor operations, and modern customer shopping journeys.</p><div className="mt-8 grid gap-4 md:grid-cols-3">{['10M+ shoppers', '28K vendors', '99.9% UI uptime ready'].map((item) => <div key={item} className="rounded-lg bg-slate-100 p-5 font-black dark:bg-slate-800">{item}</div>)}</div></div></section>;
+}
